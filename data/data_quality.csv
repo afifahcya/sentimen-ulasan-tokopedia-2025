@@ -1,0 +1,11 @@
+,missing,missing_percent,dtype_awal
+review_text,0,0.0,str
+review_date,0,0.0,str
+review_id,0,0.0,int64
+product_name,0,0.0,str
+product_category,0,0.0,str
+product_variant,38794,59.19,str
+product_price,0,0.0,int64
+product_url,0,0.0,str
+product_id,0,0.0,int64
+rating,0,0.0,int64

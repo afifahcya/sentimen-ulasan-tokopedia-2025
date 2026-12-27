@@ -1,0 +1,76 @@
+﻿sentiment_label,rank,term,tfidf_score
+Negatif,1,tidak,0.079644
+Negatif,2,kirim,0.024573
+Negatif,3,sudah,0.023096
+Negatif,4,barang,0.022997
+Negatif,5,saya,0.022832
+Negatif,6,tapi,0.022004
+Negatif,7,beli,0.02128
+Negatif,8,tidak sesuai,0.02054
+Negatif,9,kecewa,0.019698
+Negatif,10,bisa,0.01882
+Negatif,11,tidak bisa,0.017849
+Negatif,12,kurang,0.015982
+Negatif,13,jual,0.015381
+Negatif,14,rusak,0.014035
+Negatif,15,padahal,0.01382
+Negatif,16,jelek,0.013381
+Negatif,17,telur,0.012449
+Negatif,18,pesan,0.012421
+Negatif,19,pecah,0.011992
+Negatif,20,datang,0.011839
+Negatif,21,lama,0.011778
+Negatif,22,udah,0.011569
+Negatif,23,pakai,0.011483
+Negatif,24,saja,0.011058
+Negatif,25,mau,0.010874
+Netral,1,tidak,0.046294
+Netral,2,kurang,0.037268
+Netral,3,tapi,0.026497
+Netral,4,saya,0.02083
+Netral,5,kirim,0.019071
+Netral,6,barang,0.018147
+Netral,7,pecah,0.016426
+Netral,8,sudah,0.015486
+Netral,9,agak,0.014746
+Netral,10,bisa,0.014714
+Netral,11,lama,0.014108
+Netral,12,bagus,0.013782
+Netral,13,beli,0.013736
+Netral,14,saja,0.01329
+Netral,15,bagi,0.013019
+Netral,16,sayang,0.011684
+Netral,17,lebih,0.010948
+Netral,18,kurang bagus,0.01093
+Netral,19,kecewa,0.010625
+Netral,20,padahal,0.010557
+Netral,21,nyata,0.010505
+Netral,22,tipis,0.009835
+Netral,23,tidak sesuai,0.009795
+Netral,24,kecil,0.009791
+Netral,25,lain,0.009612
+Positif,1,bagus,0.03551
+Positif,2,sesuai,0.034725
+Positif,3,barang,0.033045
+Positif,4,cepat,0.030441
+Positif,5,kirim,0.025867
+Positif,6,puas,0.021962
+Positif,7,mantap,0.021654
+Positif,8,emo,0.019741
+Positif,9,emo puas,0.019654
+Positif,10,kirim cepat,0.019409
+Positif,11,baik,0.018944
+Positif,12,pesan,0.017484
+Positif,13,terima,0.017373
+Positif,14,seller,0.016956
+Positif,15,aman,0.016407
+Positif,16,barang sesuai,0.01557
+Positif,17,produk,0.015556
+Positif,18,kualitas,0.014995
+Positif,19,deskripsi,0.014927
+Positif,20,packing,0.014626
+Positif,21,sudah,0.014512
+Positif,22,sesuai deskripsi,0.014355
+Positif,23,sesuai pesan,0.014284
+Positif,24,banget,0.012652
+Positif,25,respon,0.012646
