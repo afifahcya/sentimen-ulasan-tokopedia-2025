@@ -17,7 +17,7 @@ Tim produk dan operasional e-commerce kesulitan membaca serta memetakan sumber k
 - **Kategori Keluhan Tertinggi (rating 1–3, N = 65.543):** *Makanan & Minuman* terbanyak (554 ulasan; 3,10%), *Olahraga* persentase tertinggi (506 ulasan; 3,24%)
 - **Top 5 TF-IDF Negatif:** `tidak` (0,0796), `kirim` (0,0246), `sudah` (0,0231), `barang` (0,0230), `saya` (0,0228)
 - **Kamus Data lengkap:** lihat [`data/kamus_data.md`](data/kamus_data.md)
-- **File Besar (>25 MB di Google Drive):** *(tempel tautan folder Google Drive kelompok di sini — berisi `tokopedia_reviews_clean_for_modeling.csv`, `reviews_preprocessed.csv`, dan `train_reviews.csv`)*
+- **File Besar (>25 MB di Google Drive):** *(https://drive.google.com/drive/folders/1CLCOJ-CzyrOrtQZuH3U6BRCKy4_BUX8J?usp=sharing)*
 
 ## 3. Key Results
 > Status: Menunggu hasil evaluasi model dari Jacqualine & tautan dashboard dari Aliyya.
