@@ -17,17 +17,20 @@ Tim produk dan operasional e-commerce kesulitan membaca serta memetakan sumber k
 - **Kategori Keluhan Tertinggi (rating 1–3, N = 65.543):** *Makanan & Minuman* terbanyak (554 ulasan; 3,10%), *Olahraga* persentase tertinggi (506 ulasan; 3,24%)
 - **Top 5 TF-IDF Negatif:** `tidak` (0,0796), `kirim` (0,0246), `sudah` (0,0231), `barang` (0,0230), `saya` (0,0228)
 - **Kamus Data lengkap:** lihat [`data/kamus_data.md`](data/kamus_data.md)
-- **File Besar (>25 MB di Google Drive):** *(https://drive.google.com/drive/folders/1CLCOJ-CzyrOrtQZuH3U6BRCKy4_BUX8J?usp=sharing)*
+- **Environment:** `scikit-learn==1.10.0` (disamakan untuk `tfidf_vectorizer.joblib`, `model_logreg.joblib`, dan `dashboard/requirements.txt`)
+- **File Besar (>25 MB di Google Drive):** [Folder Google Drive Kelompok 2](https://drive.google.com/drive/folders/1CLCOJ-CzyrOrtQZuH3U6BRCKy4_BUX8J?usp=sharing) — berisi `train_reviews.csv` (29,2 MB) dan `reviews_preprocessed.csv` asli (versi kompres `data/reviews_preprocessed.csv.gz` tersedia di repo)
 
 ## 3. Key Results
-> Status: Menunggu hasil evaluasi model dari Jacqualine & tautan dashboard dari Aliyya.
+Evaluasi pada **13.096 data uji** (159 Negatif, 160 Netral, 12.777 Positif):
 
-| Model | F1-Macro | Precision (Macro) | Recall (Macro) | Accuracy | Catatan Bisnis |
-| :--- | :---: | :---: | :---: | :---: | :--- |
-| Multinomial Naive Bayes (Baseline) | — | — | — | — | Menunggu Jacqualine |
-| Logistic Regression (Pembanding) | — | — | — | — | Menunggu Jacqualine |
+| Model | F1-Macro | Accuracy | Recall Negatif | Recall Netral |
+| :--- | :---: | :---: | :---: | :---: |
+| Multinomial Naive Bayes (`alpha=0.01`) | 0,521 | 0,978 | 28,9% | 12,5% |
+| **LogReg balanced (`C=10`)** | **0,539** | **0,962** | **52,8%** | **29,4%** |
 
-- **Live Dashboard:** *menunggu tautan Streamlit dari Aliya*
+Model **LogReg balanced (`C=10`)** dipilih karena menghasilkan **F1-Macro tertinggi** dan menangkap keluhan kelas minoritas jauh lebih baik (499 salah prediksi / 3,81%).
+
+> Status: Menunggu revisi final `model_logreg.joblib` (`random_state=42`, `scikit-learn 1.10.0`) dari Jacqualine & tautan dashboard publik dari Aliyya.
 
 ## 4. Repository Structure
 ```text
@@ -43,7 +46,10 @@ Tim produk dan operasional e-commerce kesulitan membaca serta memetakan sumber k
 │   ├── data_quality.csv
 │   ├── distribusi_rating.csv
 │   ├── distribusi_sentimen.csv
+│   ├── error_analysis.csv
 │   ├── keluhan_per_kategori.csv
+│   ├── model_logreg.joblib
+│   ├── reviews_preprocessed.csv.gz
 │   ├── statistik_panjang_ulasan.csv
 │   ├── tfidf_vectorizer.joblib
 │   ├── tokopedia_product_reviews_2025-selected-columns.csv
