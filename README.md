@@ -52,6 +52,7 @@ Tim produk dan operasional e-commerce kesulitan membaca serta memetakan sumber k
 │   └── ulasan_rating_1_sampai_3_untuk_analisis_keluhan.csv
 ├── notebook/
 │   ├── data_engineering_eda.py
+|   ├── 01_cleaning_eda.ipynb
 │   ├── 02_preprocessing_tfidf.ipynb
 │   ├── 03_modeling_error_analysis.ipynb       # dalam proses (Jacqualine)
 │   └── kelompok2_sentimen_tokopedia_final.ipynb  # dalam proses notebook gabungan akhir
