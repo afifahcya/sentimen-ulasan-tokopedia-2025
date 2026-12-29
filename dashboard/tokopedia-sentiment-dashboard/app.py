@@ -2,7 +2,7 @@ import streamlit as st
 import pandas as pd
 
 JUDUL_DASHBOARD = "Dashboard Analisis Sentimen Ulasan Produk Tokopedia 2025"
-DATA_PATH = "data/error_analysis (2).csv"
+DATA_PATH = "data/error_analysis.csv"
 TREN_PATH = "data/tren_ulasan_bulanan.csv"
 
 st.set_page_config(page_title=JUDUL_DASHBOARD, layout="wide")
