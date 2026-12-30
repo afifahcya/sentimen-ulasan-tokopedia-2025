@@ -117,7 +117,7 @@ avg_conf = float(df["keyakinan"].mean()) if "keyakinan" in df.columns else 0.0
 # KPI Global
 c1, c2, c3, c4 = st.columns(4)
 c1.metric("Total Ulasan", "65.543")
-c2.metric("Positif", "97,56%")
+c2.metric("Positif", "96,98%")
 c3.metric("Netral", "1,22%")
 c4.metric("Negatif", "1,22%")
 
