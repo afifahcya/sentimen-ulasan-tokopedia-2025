@@ -7,6 +7,8 @@
 
 Mini Project P15 Kelompok 2, Mata Kuliah Sains Data (W152500014), Program Studi Teknik Informatika, Universitas Mercu Buana.
 
+🔗 **Live Dashboard:** [https://sentimen-tokopedia-kelompok2.streamlit.app/](https://sentimen-tokopedia-kelompok2.streamlit.app/)
+
 ## 1. Business Problem
 Tim produk dan operasional e-commerce kesulitan membaca serta memetakan sumber keluhan utama secara manual dari ribuan ulasan pelanggan berbintang 1–3. Proyek ini membangun klasifikasi sentimen 3 kelas (`Positif`, `Netral`, `Negatif`) berbasis TF-IDF untuk mengidentifikasi kata kunci keluhan utama dan menyajikannya dalam dashboard interaktif agar prioritas perbaikan produk lebih terarah.
 
@@ -30,7 +32,7 @@ Evaluasi pada **13.096 data uji** (159 Negatif, 160 Netral, 12.777 Positif):
 
 Model **LogReg balanced (`C=10`)** dipilih karena menghasilkan **F1-Macro tertinggi** dan menangkap keluhan kelas minoritas jauh lebih baik (499 salah prediksi / 3,81%).
 
-> Status: Menunggu revisi final `model_logreg.joblib` (`random_state=42`, `scikit-learn 1.10.0`) dari Jacqualine & tautan dashboard publik dari Aliyya.
+> **Dashboard Publik:** [https://sentimen-tokopedia-kelompok2.streamlit.app/](https://sentimen-tokopedia-kelompok2.streamlit.app/)
 
 ## 4. Repository Structure
 ```text
@@ -58,33 +60,30 @@ Model **LogReg balanced (`C=10`)** dipilih karena menghasilkan **F1-Macro tertin
 │   └── ulasan_rating_1_sampai_3_untuk_analisis_keluhan.csv
 ├── notebook/
 │   ├── data_engineering_eda.py
-|   ├── 01_cleaning_eda.ipynb
+│   ├── 01_cleaning_eda.ipynb
 │   ├── 02_preprocessing_tfidf.ipynb
-│   ├── 03_modeling_error_analysis.ipynb       # dalam proses (Jacqualine)
-│   └── kelompok2_sentimen_tokopedia_final.ipynb  # dalam proses notebook gabungan akhir
+│   ├── 03_modeling_error_analysis.ipynb
+│   └── kelompok2_sentimen_tokopedia_final.ipynb
 ├── dashboard/
-│   ├── app.py                                 # dalam proses (Aliyya)
-│   └── requirements.txt                       # dalam proses (Aliyya)
+│   ├── app.py
+│   └── requirements.txt
 ├── report/
 │   ├── distribusi_rating.png
 │   ├── keluhan_per_kategori.png
 │   ├── tren_ulasan_bulanan.png
-│   └── artikel_ilmiah.pdf                     # dalam proses (Revaliza)
+│   └── artikel_ilmiah.pdf
 ├── slides/
-│   └── pitch_deck.pdf                         # dalam proses (Revaliza)
+│   └── pitch_deck.pdf
 └── README.md
-```
 
-## 5. How to Run
-```bash
+## 4. How to run
 pip install -r dashboard/requirements.txt
 streamlit run dashboard/app.py
-```
 
-## 6. Contributors & Roles
-- **Afifah** — Project Lead & Data Governance
-- **Brananti Ratuasty** — Data Engineer & EDA
-- **Naisyila Ratu Iklimah** — Text Preprocessing & TF-IDF
-- **Jacqualine Angeline Manupasak** — Machine Learning Modeler
-- **Aliyya Akbarina Bracilla** — Dashboard Developer
-- **Revaliza Asmaul Fitri** — Scientific Writer & Pitch Deck
+##6. Contributors & Roles
+Afifah — Project Lead & Data Governance
+Brananti Ratuasty — Data Engineer & EDA
+Naisyila Ratu Iklimah — Text Preprocessing & TF-IDF
+Jacqualine Angeline Manupasak — Machine Learning Modeler
+Aliyya Akbarina Bracilla — Dashboard Developer
+Revaliza Asmaul Fitri — Scientific Writer & Pitch Deck
