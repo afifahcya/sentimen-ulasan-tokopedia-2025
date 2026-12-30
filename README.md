@@ -75,15 +75,18 @@ Model **LogReg balanced (`C=10`)** dipilih karena menghasilkan **F1-Macro tertin
 ├── slides/
 │   └── pitch_deck.pdf
 └── README.md
+```
 
-## 4. How to run
+## 5. How to Run
+```bash
 pip install -r dashboard/requirements.txt
 streamlit run dashboard/app.py
+```
 
-##6. Contributors & Roles
-Afifah — Project Lead & Data Governance
-Brananti Ratuasty — Data Engineer & EDA
-Naisyila Ratu Iklimah — Text Preprocessing & TF-IDF
-Jacqualine Angeline Manupasak — Machine Learning Modeler
-Aliyya Akbarina Bracilla — Dashboard Developer
-Revaliza Asmaul Fitri — Scientific Writer & Pitch Deck
+## 6. Contributors & Roles
+- **Afifah** — Project Lead & Data Governance
+- **Brananti Ratuasty** — Data Engineer & EDA
+- **Naisyila Ratu Iklimah** — Text Preprocessing & TF-IDF
+- **Jacqualine Angeline Manupasak** — Machine Learning Modeler
+- **Aliyya Akbarina Bracilla** — Dashboard Developer
+- **Revaliza Asmaul Fitri** — Scientific Writer & Pitch Deck
