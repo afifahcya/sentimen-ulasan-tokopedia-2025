@@ -34,8 +34,6 @@ Model **LogReg balanced (`alpha=0.1`)** dipilih karena menghasilkan **F1-Macro t
 
 > **Dashboard Publik:** [https://sentimen-tokopedia-kelompok2.streamlit.app/](https://sentimen-tokopedia-kelompok2.streamlit.app/)
 
-> **Dashboard Publik:** [https://sentimen-tokopedia-kelompok2.streamlit.app/](https://sentimen-tokopedia-kelompok2.streamlit.app/)
-
 ## 4. Repository Structure
 ```text
 ├── data/
