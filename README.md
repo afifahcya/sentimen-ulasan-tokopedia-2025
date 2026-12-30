@@ -28,9 +28,11 @@ Evaluasi pada **13.096 data uji** (159 Negatif, 160 Netral, 12.777 Positif):
 | Model | F1-Macro | Accuracy | Recall Negatif | Recall Netral |
 | :--- | :---: | :---: | :---: | :---: |
 | Multinomial Naive Bayes (`alpha=0.01`) | 0,521 | 0,978 | 28,9% | 12,5% |
-| **LogReg balanced (`C=10`)** | **0,539** | **0,962** | **52,8%** | **29,4%** |
+| **LogReg balanced (`alpha=0.1`)** | **0,539** | **0,962** | **52,8%** | **29,4%** |
 
-Model **LogReg balanced (`C=10`)** dipilih karena menghasilkan **F1-Macro tertinggi** dan menangkap keluhan kelas minoritas jauh lebih baik (499 salah prediksi / 3,81%).
+Model **LogReg balanced (`alpha=0.1`)** dipilih karena menghasilkan **F1-Macro tertinggi** dan menangkap keluhan kelas minoritas jauh lebih baik (499 salah prediksi / 3,81%).
+
+> **Dashboard Publik:** [https://sentimen-tokopedia-kelompok2.streamlit.app/](https://sentimen-tokopedia-kelompok2.streamlit.app/)
 
 > **Dashboard Publik:** [https://sentimen-tokopedia-kelompok2.streamlit.app/](https://sentimen-tokopedia-kelompok2.streamlit.app/)
 
